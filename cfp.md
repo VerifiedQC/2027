@@ -52,7 +52,7 @@ All submissions are handled via [EasyChair](https://easychair.org/conferences/?c
   </div>
   <div class="vqc-dates__item">
     <span class="vqc-dates__label">Notification</span>
-    <span class="vqc-dates__value">Tuesday, June 1, 2027</span>
+    <span class="vqc-dates__value">Saturday, May 15, 2027</span>
   </div>
   <div class="vqc-dates__item vqc-dates__item--brand">
     <span class="vqc-dates__label">Workshop</span>
