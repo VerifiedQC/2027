@@ -51,7 +51,7 @@ The first edition, [VQC 2025](https://verifiedqc.github.io/2025/) at CAV 2025 in
   </a>
   <a class="vqc-dates__item" href="{{ '/cfp' | relative_url }}">
     <span class="vqc-dates__label">Notification</span>
-    <span class="vqc-dates__value">Tuesday, June 1, 2027</span>
+    <span class="vqc-dates__value">Saturday, May 15, 2027</span>
   </a>
   <a class="vqc-dates__item vqc-dates__item--brand" href="https://conferences.i-cav.org/2027/">
     <span class="vqc-dates__label">Workshop</span>
